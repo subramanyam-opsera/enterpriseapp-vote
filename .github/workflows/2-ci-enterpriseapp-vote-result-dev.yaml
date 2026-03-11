@@ -108,7 +108,7 @@ jobs:
           docker load -i "${{ env.SERVICE_NAME }}-${IMAGE_TAG}.tar"
 
       - name: Run Grype scan
-        uses: anchore/scan-action@v3
+        uses: anchore/scan-action@v7
         id: grype
         with:
           image: "${{ env.SERVICE_NAME }}:${{ needs.build-image.outputs.image_tag }}"
