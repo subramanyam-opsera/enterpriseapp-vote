@@ -99,7 +99,7 @@ jobs:
     continue-on-error: true
     steps:
       - name: Download image artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: docker-image-${{ env.SERVICE_NAME }}
 
@@ -148,7 +148,7 @@ jobs:
         uses: aws-actions/amazon-ecr-login@v2
 
       - name: Download image artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: docker-image-${{ env.SERVICE_NAME }}
 
