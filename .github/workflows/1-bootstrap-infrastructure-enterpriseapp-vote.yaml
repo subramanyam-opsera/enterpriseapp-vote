@@ -307,7 +307,7 @@ jobs:
     if: ${{ github.event.inputs.confirm == 'yes' }}
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           token: ${{ secrets.GH_PAT }}
           fetch-depth: 0
